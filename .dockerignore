@@ -1,0 +1,9 @@
+.venv/
+.git/
+.gitignore
+.claude/
+src/sandbox-image/dbt-mcp/
+src/sandbox-image/dbt_project/target/
+src/sandbox-image/dbt_project/logs/
+src/sandbox-image/dbt_project/package-lock.yml
+src/datagen/

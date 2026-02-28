@@ -1,0 +1,19 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - WHISTLER_SANDBOX_ENABLED=true
+      - WHISTLER_SANDBOX_NETWORK=whistler
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - whistler
+
+networks:
+  whistler:
+    name: whistler

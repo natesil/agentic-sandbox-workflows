@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Testing / Linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# dbt
+**/target/
+**/logs/
+**/dbt_packages/
+**/package-lock.yml
+
+# Project-specific
+dbt-mcp/
+src/sandbox-image/dbt-mcp/
+
+# Docker
+*.log

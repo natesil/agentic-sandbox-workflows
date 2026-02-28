@@ -1,0 +1,6 @@
+whistler_dev:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ':memory:'
